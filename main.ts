@@ -27,7 +27,8 @@ if (existsSync(join(here, 'screenshots'))) {
 
 // The scorer's own caps: only text_max_bytes shapes the bytes; the others refuse an entry
 // the scorer would refuse (more than 4 screenshots or one over 256 KiB; more than 993 files
-// in game/ or 48 MiB of game files in all, or a path under game/ over 1000 bytes).
+// in game/ or 48 MiB of game files in all, or a path under game/ over 1000 bytes). The caps
+// below are the ones the kit's starter prints, copied from its gate reference.
 const caps: DossierCaps = {
   text_max_bytes: 163840,
   screenshots: { max: 4, max_bytes: 262144 },
